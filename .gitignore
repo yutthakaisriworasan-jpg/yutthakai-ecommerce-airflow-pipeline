@@ -1,0 +1,8 @@
+# Python build and cache
+__pycache__/
+*.pyc
+
+# Ignored data logs (Local generated files)
+logs/*.json
+logs/*.csv
+logs/*.parquet
